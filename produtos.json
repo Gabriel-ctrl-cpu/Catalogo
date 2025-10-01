@@ -1,0 +1,50 @@
+[
+    {
+        "nome": "Smartphone XYZ",
+        "preco": 1299.99,
+        "descricao": "Um smartphone com câmera de alta resolução e bateria de longa duração,perfeito para o dia a dia.",
+        "categoria": "Eletrônicos"
+    },
+    {
+        "nome": "Notebook Gamer Ultra",
+        "preco": 7500,
+        "descricao": "Notebook potente com processador de última geração, 32GB RAM e placa devídeo dedicada para jogos.",
+        "categoria": "Eletrônicos"
+    },
+    {
+        "nome": "Teclado Mecânico RGB",
+        "preco": 250.5,
+        "descricao": "Teclado com switches azuis, retroiluminação RGB personalizável e layoutABNT2.",
+        "categoria": "Periféricos"
+    },
+    {
+        "nome": "Mouse Sem Fio Ergonômico",
+        "preco": 99.9,
+        "descricao": "Mouse confortável e preciso, ideal para longas horas de trabalho ou estudo,com bateria de longa duração.",
+        "categoria": "Periféricos"
+    },
+    {
+        "nome": "Livro: Aprenda PHP em 24h",
+        "preco": 49.99,
+        "descricao": "Guia completo para iniciantes em PHP, abordando desde o básico até tópicosavançados.",
+        "categoria": "Livros"
+    },
+    {
+        "nome": "Fone de Ouvido Bluetooth",
+        "preco": 180,
+        "descricao": "Fone com cancelamento de ruído, som de alta fidelidade e até 20h de bateria.",
+        "categoria": "Eletrônicos"
+    },
+    {
+        "nome": "misca musca",
+        "preco": 23.89,
+        "descricao": "werewrwerewrewrwr",
+        "categoria": "papel"
+    },
+    {
+        "nome": "misca musca",
+        "preco": 23.89,
+        "descricao": "werewrwerewrewrwr",
+        "categoria": "papel"
+    }
+]
